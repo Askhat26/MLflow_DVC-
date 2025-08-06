@@ -1,0 +1,22 @@
+# Ignore Python environment
+project/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env/
+.venv/
+env/
+venv/
+
+*.h5
+*.mp4
+*.zip
+node_modules/
+models/
+data/
+
+
+# VSCode settings (optional)
+.vscode/
